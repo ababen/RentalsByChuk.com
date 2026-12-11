@@ -13,6 +13,7 @@ export default function LandlordsPage(){
         <div className="bg-white border border-[#E7E5E4] rounded-2xl p-5"><div className="font-extrabold">HOA Rental Rights Check</div><div className="text-sm text-[#57534E] mt-1">Six key communities with rules on file. Know your rental rules before you list.</div><Link href="/hoa-checker" className="mt-3 inline-block bg-[#0B1D3A] text-white px-4 py-2 rounded-full text-sm font-bold">Check My HOA →</Link></div>
         <div className="bg-white border border-[#E7E5E4] rounded-2xl p-5"><div className="font-extrabold">Seasonal vs Annual</div><div className="text-sm text-[#57534E] mt-1">2-3× premium Dec–Apr. See which nets more after vacancy.</div><Link href="/hoa-checker" className="mt-3 inline-block bg-white border border-[#E7E5E4] px-4 py-2 rounded-full text-sm font-bold">Open Calculator</Link></div>
       </div>
+      <p className="mt-4 text-sm text-[#57534E] max-w-[700px]">Would rather sell than become a landlord? Cash4HomeFL makes <a href="https://cash4homefl.com/we-buy-houses-rental" className="font-bold text-[#0CA89A] underline">cash offers on rental properties</a>, tenants or not.</p>
       <div className="mt-8 bg-[#0B1D3A] text-white rounded-2xl p-6">
         <h2 className="text-2xl text-white">How I work</h2>
         <div className="mt-3 grid md:grid-cols-2 gap-3 text-sm">
